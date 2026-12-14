@@ -238,12 +238,13 @@ export const TESTIMONIALS: TestimonialItem[] = [
   },
   {
     id: 'dep-3',
-    isPending: true,
-    status: '[DEPOIMENTO REAL PENDENTE]',
+    isPending: false,
+    channel: 'whatsapp',
+    status: 'Relato real via WhatsApp',
     quote:
-      '[DEPOIMENTO REAL PENDENTE: inserir relato verificado de casamento ou aniversário com costela fogo de chão]',
-    author: '[NOME DO CLIENTE PENDENTE]',
-    eventInfo: '[TIPO DE EVENTO E CIDADE PENDENTE]',
+      'Bom dia!! Gostaríamos de agradecer a toda sua equipe pelo excelente trabalho na nossa confraternização! Obrigada pelo carinho, dedicação e capricho. A comida estava maravilhosa, com um sabor sensacional! Tudo preparado com muito cuidado e qualidade. Vocês fizeram a diferença no nosso dia! Muito obrigada ✨',
+    author: 'Maria Eduarda',
+    eventInfo: 'RH Transmoor · Confraternização corporativa',
   },
 ];
 
